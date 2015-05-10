@@ -1,4 +1,4 @@
-# Getting the app up and ruing
+# Getting the app up and running
 Install docker
 Download the DockerFile
 Make an image from the DockerFile (Docker build .)
