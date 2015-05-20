@@ -1,5 +1,5 @@
 # Project site
-helpingoldies.com
+http://helpingoldies.com
 # Repository
 https://github.com/robisrob/domygroceries
 # Build pipeline
